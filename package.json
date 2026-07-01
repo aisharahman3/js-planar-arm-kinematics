@@ -1,0 +1,22 @@
+{
+  "name": "planar-arm-kinematics",
+  "version": "1.0.2",
+  "author": "Emeka Obi",
+  "description": "Forward and inverse kinematics for planar (2-link and general n-link) revolute robot arms.",
+  "license": "Unlicense",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "keywords": [
+    "robotics",
+    "kinematics",
+    "inverse-kinematics",
+    "manipulator",
+    "planar-arm"
+  ],
+  "scripts": {
+    "test": "node --test"
+  }
+}
